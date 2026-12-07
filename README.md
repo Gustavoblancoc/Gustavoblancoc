@@ -34,7 +34,7 @@ Cada projeto nasceu de um problema real. Assim fica fácil ver **para que ele se
       <b>Problema:</b> os eventos da comunidade ficavam espalhados em conversas e ninguém sabia o que ia acontecer.<br>
       <b>Solução:</b> um calendário único em que cada área cadastra seus eventos com cor, local e responsável. Quem edita usa senha, e qualquer pessoa pode consultar.
       <br><br>
-      <sub><b>JavaScript · Supabase (RLS + PL/pgSQL) · Netlify · 48 cenários de teste</b></sub>
+      <sub><b>JavaScript · Supabase (RLS + PL/pgSQL) · Netlify · 49 cenários de teste</b></sub>
       <br><br>
       <a href="https://agenda-torre-forte-2027.netlify.app"><img src="https://img.shields.io/badge/ver%20online-B7301F?style=for-the-badge&logo=netlify&logoColor=white" alt="Ver online"></a>
       <a href="https://github.com/Gustavoblancoc/agenda-torre-forte-2027"><img src="https://img.shields.io/badge/c%C3%B3digo-0B1B2E?style=for-the-badge&logo=github&logoColor=white" alt="Ver código"></a>
