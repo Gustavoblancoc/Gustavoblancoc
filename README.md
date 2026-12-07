@@ -59,14 +59,6 @@ Uso a base em tecnologia (programação e infraestrutura) para automatizar rotin
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>🎬 Busca de Vídeos</h4>
-      Busca de vídeos do YouTube com player integrado e lista de favoritos. Revisado em 2026 com foco em segurança e testes automatizados.
-      <br><br>
-      <sub><b>Node.js · Express · JavaScript</b></sub>
-      <br><br>
-      <a href="https://github.com/Gustavoblancoc/projeto-dev-front"><img src="https://img.shields.io/badge/c%C3%B3digo-0B1B2E?style=for-the-badge&logo=github&logoColor=white" alt="Ver código"></a>
-    </td>
-    <td width="50%" valign="top">
       <h4>📅 Agenda Torre Forte 2027</h4>
       Calendário compartilhado de eventos de uma comunidade, com edição protegida por senha e visualização pública.
       <br><br>
@@ -74,8 +66,6 @@ Uso a base em tecnologia (programação e infraestrutura) para automatizar rotin
       <br><br>
       <a href="https://agenda-torre-forte-2027.netlify.app"><img src="https://img.shields.io/badge/ver%20online-B7301F?style=for-the-badge&logo=netlify&logoColor=white" alt="Ver online"></a>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h4>💳 Meus Gastos</h4>
       Controle de gastos pessoais por mês e forma de pagamento, com ciclo de fatura do cartão e exportação para CSV.
@@ -84,7 +74,9 @@ Uso a base em tecnologia (programação e infraestrutura) para automatizar rotin
       <br><br>
       <img src="https://img.shields.io/badge/em%20breve-555555?style=for-the-badge&logo=github&logoColor=white" alt="Em breve">
     </td>
-    <td width="50%" valign="top">
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
       <h4>🚚 Logística Blanco</h4>
       Site institucional para empresa de logística, com rastreamento de carga e contato direto pelo WhatsApp.
       <br><br>
