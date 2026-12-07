@@ -108,9 +108,9 @@ Cada projeto nasceu de um problema real. Assim fica fácil ver **para que ele se
     <td width="50%" valign="top">
       <h4>💳 Meus Gastos</h4>
       <b>Problema:</b> difícil saber quanto foi gasto no cartão, no débito e nos vales em cada mês.<br>
-      <b>Solução:</b> um app que separa os gastos por forma de pagamento e categoria, compara com o mês anterior e entende o ciclo da fatura do cartão.
+      <b>Solução:</b> um app que separa os gastos por forma de pagamento e categoria, compara com o mês anterior e entende o ciclo da fatura do cartão. Com o <b>📷 leitor de nota fiscal</b>, é só fotografar a nota que ele preenche o valor, a forma de pagamento e até escreve "Jantar" pelo horário.
       <br><br>
-      <sub><b>JavaScript · CSS · Testes automatizados</b></sub>
+      <sub><b>JavaScript · OCR · QR Code · 70 testes automatizados</b></sub>
       <br><br>
       <a href="https://gustavoblancoc.github.io/meus-gastos/"><img src="https://img.shields.io/badge/abrir%20o%20app-0e3a2c?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Abrir o app"></a>
       <a href="https://github.com/Gustavoblancoc/meus-gastos"><img src="https://img.shields.io/badge/c%C3%B3digo-0B1B2E?style=for-the-badge&logo=github&logoColor=white" alt="Ver código"></a>
