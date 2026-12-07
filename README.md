@@ -23,47 +23,44 @@ Trabalho com **carga aérea internacional** no aeroporto de Guarulhos e tenho fo
 - 🎯 **Objetivo:** levar automação e dados para a rotina da logística e do comércio exterior
 - 📚 **Estudando:** certificação **CPA-20 (ANBIMA)**
 
-## Projetos em destaque
+## 🚀 Projetos em pista
 
-### 💳 [Meus Gastos](https://github.com/Gustavoblancoc/meus-gastos)
-
-Controle de gastos pessoais por mês e forma de pagamento (crédito, débito, VR e VA), com **leitor de nota fiscal**: basta fotografar a nota e o app preenche valor, data, local, forma de pagamento e categoria.
+Cada projeto nasceu de um problema real. Assim fica fácil ver **para que ele serve**:
 
 <table>
   <tr>
-    <td width="38%" valign="top">
-      <img src="https://raw.githubusercontent.com/Gustavoblancoc/meus-gastos/main/docs/celular.png" alt="Meus Gastos no celular" width="100%">
-    </td>
-    <td width="62%" valign="top">
-      <b>Destaques técnicos</b>
-      <ul>
-        <li><b>OCR no próprio aparelho</b> (Tesseract.js + WebAssembly) e leitura do <b>QR Code da NFC-e</b>, com validação da chave de acesso</li>
-        <li><b>Privacidade por padrão:</b> sem servidor e sem cadastro; os dados ficam só no navegador, e nenhuma requisição sai do site</li>
-        <li><b>128 testes automatizados:</b> 23 de regras e 105 de ponta a ponta no Chrome, Android e iPhone/Safari</li>
-        <li><b>Segurança:</b> CSP restritiva, proteção contra XSS, CSV injection, ReDoS e clickjacking, além de análise CodeQL</li>
-        <li><b>JavaScript puro</b>, sem framework, instalável na tela inicial do celular</li>
-      </ul>
-      <a href="https://gustavoblancoc.github.io/meus-gastos/"><img src="https://img.shields.io/badge/abrir%20o%20app-0e3a2c?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Abrir o app"></a>
-      <a href="https://github.com/Gustavoblancoc/meus-gastos"><img src="https://img.shields.io/badge/ver%20c%C3%B3digo-0B1B2E?style=for-the-badge&logo=github&logoColor=white" alt="Ver código"></a>
+    <td width="50%" valign="top">
+      <h4>📅 Agenda Torre Forte 2027</h4>
+      <b>Problema:</b> os eventos da comunidade ficavam espalhados em conversas e ninguém sabia o que ia acontecer.<br>
+      <b>Solução:</b> um calendário único em que cada área cadastra seus eventos com cor, local e responsável. Quem edita usa senha, e qualquer pessoa pode consultar.
       <br><br>
-      <a href="https://github.com/Gustavoblancoc/meus-gastos/actions/workflows/testes.yml"><img src="https://github.com/Gustavoblancoc/meus-gastos/actions/workflows/testes.yml/badge.svg" alt="Testes"></a>
-      <a href="https://github.com/Gustavoblancoc/meus-gastos/actions/workflows/codeql.yml"><img src="https://github.com/Gustavoblancoc/meus-gastos/actions/workflows/codeql.yml/badge.svg" alt="CodeQL"></a>
+      <sub><b>JavaScript · Supabase · Netlify</b></sub>
+      <br><br>
+      <a href="https://agenda-torre-forte-2027.netlify.app"><img src="https://img.shields.io/badge/ver%20online-B7301F?style=for-the-badge&logo=netlify&logoColor=white" alt="Ver online"></a>
+    </td>
+    <td width="50%" valign="top">
+      <h4>💳 Meus Gastos</h4>
+      <b>Problema:</b> difícil saber quanto foi gasto no cartão, no débito e nos vales em cada mês.<br>
+      <b>Solução:</b> um app que separa os gastos por forma de pagamento e categoria, compara com o mês anterior e entende o ciclo da fatura do cartão. Com o <b>📷 leitor de nota fiscal</b>, é só fotografar a nota que ele preenche o valor, a forma de pagamento e até escreve "Jantar" pelo horário.
+      <br><br>
+      <sub><b>JavaScript · OCR · QR Code · 128 testes automatizados</b></sub>
+      <br><br>
+      <a href="https://gustavoblancoc.github.io/meus-gastos/"><img src="https://img.shields.io/badge/abrir%20o%20app-0e3a2c?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Abrir o app"></a>
+      <a href="https://github.com/Gustavoblancoc/meus-gastos"><img src="https://img.shields.io/badge/c%C3%B3digo-0B1B2E?style=for-the-badge&logo=github&logoColor=white" alt="Ver código"></a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h4>🚚 Logística Blanco</h4>
+      <b>Problema:</b> uma empresa de logística precisa passar confiança e ser fácil de contatar.<br>
+      <b>Solução:</b> um site institucional com rastreamento de carga e contato direto pelo WhatsApp.
+      <br><br>
+      <sub><b>HTML · CSS · JavaScript</b></sub>
+      <br><br>
+      <img src="https://img.shields.io/badge/em%20breve-555555?style=for-the-badge&logo=github&logoColor=white" alt="Em breve">
     </td>
   </tr>
 </table>
-
-### 📅 Agenda Torre Forte 2027
-
-Calendário compartilhado de eventos de uma comunidade. Cada área cadastra seus eventos com cor, local e responsável; a edição é protegida por senha e a consulta é aberta a todos.
-
-<sub><b>JavaScript · Supabase · Netlify</b></sub> &nbsp;
-<a href="https://agenda-torre-forte-2027.netlify.app">Ver online →</a>
-
-### 🚚 Logística Blanco <sub><i>(em desenvolvimento)</i></sub>
-
-Site institucional para empresa de logística, com rastreamento de carga e contato direto pelo WhatsApp.
-
-<sub><b>HTML · CSS · JavaScript</b></sub>
 
 ## Competências
 
