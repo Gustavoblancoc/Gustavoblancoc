@@ -209,12 +209,6 @@ Na carga aérea, nada embarca sem passar pelo raio-X. Com código é igual: **ne
 - 🎓 **Sistemas de Informação**
 - 📚 **CPA-20 (ANBIMA)**, em preparação: certificação do mercado financeiro, porque curiosidade não tem limite de bagagem
 
-## 🎲 Curiosidades
-
-- ✈️ Trabalho num lugar onde "o voo atrasou" é um problema técnico, e não só uma desculpa
-- 🧩 Gosto de transformar tarefas repetitivas em botões que fazem tudo sozinhos
-- 🔍 Quando algo funciona, a minha primeira pergunta é: *"e como alguém quebraria isso?"*
-
 <details>
 <summary><b>🇺🇸 English summary</b></summary>
 <br>
