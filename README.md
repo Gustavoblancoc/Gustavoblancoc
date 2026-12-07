@@ -64,13 +64,6 @@ Uso a base em tecnologia (programação e infraestrutura) para automatizar rotin
 - 🎓 **Sistemas de Informação**
 - 📚 **CPA-20 (ANBIMA)**, em preparação
 
-## Estatísticas
-
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Gustavoblancoc&show_icons=true&hide_border=true&bg_color=0B1B2E&title_color=F0A93B&icon_color=F0A93B&text_color=D6E2EE&locale=pt-br" alt="Estatísticas do GitHub">
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gustavoblancoc&layout=compact&hide_border=true&bg_color=0B1B2E&title_color=F0A93B&text_color=D6E2EE&locale=pt-br" alt="Linguagens mais usadas">
-</p>
-
 <details>
 <summary><b>🇺🇸 English summary</b></summary>
 <br>
