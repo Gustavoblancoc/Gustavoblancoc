@@ -16,23 +16,23 @@
   <rect width="1200" height="320" rx="24" fill="url(#grid)"/>
 
   <!-- rota de voo -->
-  <path id="rota" d="M120 250 C 380 60, 760 60, 1080 210" fill="none" stroke="url(#gold)" stroke-width="3" stroke-dasharray="10 12" stroke-linecap="round">
+  <path id="rota" d="M120 270 C 420 205, 780 205, 1080 255" fill="none" stroke="url(#gold)" stroke-width="3" stroke-dasharray="10 12" stroke-linecap="round">
     <animate attributeName="stroke-dashoffset" from="0" to="-220" dur="6s" repeatCount="indefinite"/>
   </path>
-  <circle cx="120" cy="250" r="9" fill="#F0A93B"/>
-  <circle cx="120" cy="250" r="18" fill="none" stroke="#F0A93B" stroke-opacity=".4"/>
-  <circle cx="1080" cy="210" r="9" fill="#F0A93B"/>
-  <text x="120" y="290" fill="#A9C1D9" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="2">GRU</text>
-  <text x="1080" y="250" fill="#A9C1D9" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="2">&lt;/&gt;</text>
+  <circle cx="120" cy="270" r="9" fill="#F0A93B"/>
+  <circle cx="120" cy="270" r="18" fill="none" stroke="#F0A93B" stroke-opacity=".4"/>
+  <circle cx="1080" cy="255" r="9" fill="#F0A93B"/>
+  <text x="120" y="305" fill="#A9C1D9" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="2">GRU</text>
+  <text x="1080" y="290" fill="#A9C1D9" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="2">&lt;/&gt;</text>
 
   <!-- avião percorrendo a rota -->
   <g fill="#FFFFFF">
-    <path d="M-14 -3 L4 -3 L12 -12 L16 -12 L11 -3 L18 -3 L22 -7 L25 -7 L22 0 L25 7 L22 7 L18 3 L11 3 L16 12 L12 12 L4 3 L-14 3 Q-18 0 -14 -3 Z"/>
+    <path transform="scale(1.4)" d="M14 -3 L-4 -3 L-12 -13 L-16 -13 L-11 -3 L-18 -3 L-22 -8 L-25 -8 L-22 0 L-25 8 L-22 8 L-18 3 L-11 3 L-16 13 L-12 13 L-4 3 L14 3 Q19 0 14 -3 Z"/>
     <animateMotion dur="9s" repeatCount="indefinite" rotate="auto">
       <mpath href="#rota"/>
     </animateMotion>
   </g>
 
-  <text x="600" y="150" fill="#FFFFFF" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="64" font-weight="800" text-anchor="middle" letter-spacing="-1">Gustavo Blanco</text>
-  <text x="600" y="196" fill="url(#gold)" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="600" text-anchor="middle" letter-spacing="5">LOGÍSTICA AÉREA  ✦  TECNOLOGIA</text>
+  <text x="600" y="125" fill="#FFFFFF" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="64" font-weight="800" text-anchor="middle" letter-spacing="-1">Gustavo Blanco</text>
+  <text x="600" y="172" fill="url(#gold)" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="600" text-anchor="middle" letter-spacing="5">LOGÍSTICA AÉREA  ✦  TECNOLOGIA</text>
 </svg>

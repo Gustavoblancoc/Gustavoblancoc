@@ -7,6 +7,10 @@
   <img src="https://img.shields.io/badge/Guarulhos%20·%20SP-Brasil-0B1B2E?style=for-the-badge&logo=googlemaps&logoColor=F0A93B" alt="Guarulhos, SP">
 </p>
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3200&pause=1200&color=F0A93B&center=true&vCenter=true&width=620&lines=Agente+de+Cargas+no+Aeroporto+de+Guarulhos+(GRU);Log%C3%ADstica+a%C3%A9rea+internacional+e+tr%C3%A2nsito+aduaneiro;Sistemas+de+Informa%C3%A7%C3%A3o+%C2%B7+Desenvolvimento+web;Tecnologia+aplicada+%C3%A0+opera%C3%A7%C3%A3o+log%C3%ADstica" alt="Agente de Cargas em GRU · Logística aérea internacional · Desenvolvimento web">
+</p>
+
 ## Sobre mim
 
 Profissional de **logística aérea internacional** com formação em **Sistemas de Informação**. Atuo como Agente de Cargas no Aeroporto Internacional de Guarulhos (GRU), na operação de carga aérea e no **trânsito aduaneiro (DTA)**.
