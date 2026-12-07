@@ -87,6 +87,82 @@ Uso a base em tecnologia (programação e infraestrutura) para automatizar rotin
   </tr>
 </table>
 
+## 🔒 Qualidade e segurança
+
+Antes de publicar qualquer projeto, faço uma revisão pensando em **como alguém poderia quebrar ou invadir o sistema**. Veja o que é verificado e por que isso importa:
+
+<details>
+<summary><b>🛡️ Proteção contra código malicioso (XSS)</b></summary>
+<br>
+
+**O que é:** um ataque em que alguém esconde um código dentro de um texto (um nome, um título, um comentário) para que ele rode no navegador de quem abre a página.
+
+**Como evito:** tudo o que vem de fora (do usuário, de um banco de dados ou de outro site) entra na página **só como texto**, nunca como código. Assim, mesmo que alguém escreva um comando ali, ele aparece na tela como texto comum e não é executado.
+
+</details>
+
+<details>
+<summary><b>✅ Validação dos dados nos dois lados</b></summary>
+<br>
+
+**O que é:** conferir se cada informação recebida tem o formato e o tamanho esperados, por exemplo uma data válida, um valor maior que zero ou um texto com limite de caracteres.
+
+**Por que nos dois lados:** a conferência no navegador deixa o uso mais agradável, mas pode ser burlada. Por isso o servidor confere tudo de novo antes de gravar ou responder.
+
+</details>
+
+<details>
+<summary><b>🔑 Senhas e chaves fora do código</b></summary>
+<br>
+
+**O que é:** senhas, tokens e chaves de acesso a bancos de dados nunca ficam escritos no código publicado.
+
+**Por que importa:** qualquer pessoa pode ler um repositório público. Uma chave exposta ali daria acesso direto aos dados. As chaves ficam em variáveis de ambiente, e o que vai para o navegador tem só permissão limitada.
+
+</details>
+
+<details>
+<summary><b>🚦 Limite de requisições</b></summary>
+<br>
+
+**O que é:** um teto de quantas vezes a mesma pessoa pode chamar o servidor por minuto.
+
+**Por que importa:** impede que um robô sobrecarregue o sistema ou tente adivinhar senhas fazendo milhares de tentativas seguidas.
+
+</details>
+
+<details>
+<summary><b>📋 Cabeçalhos de segurança (CSP)</b></summary>
+<br>
+
+**O que é:** instruções que o servidor envia ao navegador dizendo de quais endereços a página pode carregar scripts, imagens e vídeos.
+
+**Por que importa:** mesmo que uma falha passe despercebida, o navegador se recusa a rodar código vindo de um lugar não autorizado. É uma segunda camada de proteção.
+
+</details>
+
+<details>
+<summary><b>📦 Bibliotecas atualizadas</b></summary>
+<br>
+
+**O que é:** checar com o `npm audit` se alguma biblioteca usada tem falha de segurança conhecida, e manter tudo na versão mais recente.
+
+**Por que importa:** boa parte das invasões explora falhas antigas que já foram corrigidas. Para não depender só de memória, uso o **Dependabot**, que avisa sozinho quando sai uma atualização.
+
+</details>
+
+<details>
+<summary><b>🧪 Testes automáticos</b></summary>
+<br>
+
+**O que é:** pequenos programas que verificam se o sistema se comporta como deveria. Por exemplo, se ele recusa um dado inválido ou se os cabeçalhos de segurança estão presentes.
+
+**Por que importa:** com o **GitHub Actions**, os testes rodam sozinhos a cada mudança no código. Se algo quebrar, aparece um aviso antes de o problema chegar a quem usa o sistema.
+
+</details>
+
+<p><sub>Toque em cada item para ver a explicação.</sub></p>
+
 ## Formação e certificações
 
 - 🎓 **Sistemas de Informação**
