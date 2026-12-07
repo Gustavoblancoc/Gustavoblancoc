@@ -112,6 +112,7 @@ Cada projeto nasceu de um problema real. Assim fica fácil ver **para que ele se
       <br><br>
       <sub><b>JavaScript · CSS · Testes automatizados</b></sub>
       <br><br>
+      <a href="https://gustavoblancoc.github.io/meus-gastos/"><img src="https://img.shields.io/badge/abrir%20o%20app-0e3a2c?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Abrir o app"></a>
       <a href="https://github.com/Gustavoblancoc/meus-gastos"><img src="https://img.shields.io/badge/c%C3%B3digo-0B1B2E?style=for-the-badge&logo=github&logoColor=white" alt="Ver código"></a>
     </td>
   </tr>
