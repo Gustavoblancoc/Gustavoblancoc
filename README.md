@@ -110,9 +110,9 @@ Cada projeto nasceu de um problema real. Assim fica fácil ver **para que ele se
       <b>Problema:</b> difícil saber quanto foi gasto no cartão, no débito e nos vales em cada mês.<br>
       <b>Solução:</b> um app que separa os gastos por forma de pagamento e categoria, compara com o mês anterior e entende o ciclo da fatura do cartão.
       <br><br>
-      <sub><b>JavaScript · CSS</b></sub>
+      <sub><b>JavaScript · CSS · Testes automatizados</b></sub>
       <br><br>
-      <img src="https://img.shields.io/badge/em%20breve-555555?style=for-the-badge&logo=github&logoColor=white" alt="Em breve">
+      <a href="https://github.com/Gustavoblancoc/meus-gastos"><img src="https://img.shields.io/badge/c%C3%B3digo-0B1B2E?style=for-the-badge&logo=github&logoColor=white" alt="Ver código"></a>
     </td>
   </tr>
   <tr>
